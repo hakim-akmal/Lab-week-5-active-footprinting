@@ -30,3 +30,11 @@ Based on the output, the IP address of my machine is 192.168.0.98.
 Command
 
 ip route
+
+Evidence
+
+<img width="955" height="150" alt="ip route" src="https://github.com/user-attachments/assets/a96d475e-2d3c-42bd-bd5d-be335eda9472" />
+
+Findings
+
+The default gateway for the system is 192.168.0.1.
